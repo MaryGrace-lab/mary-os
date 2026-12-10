@@ -109,6 +109,26 @@ html:not([data-booted]):has([data-boot-overlay]) {
   }
 }
 
+@media print {
+  @page {
+    margin: 16mm;
+  }
+
+  html {
+    color-scheme: light;
+  }
+
+  *,
+  *::before,
+  *::after {
+    color: #000 !important;
+    background: transparent !important;
+    border-color: #d4d4d4 !important;
+    box-shadow: none !important;
+    animation: none !important;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

@@ -8,7 +8,7 @@ import {
   SquareTerminal,
   User,
 } from "lucide-react";
-import type { ModuleId, SystemModule } from "@/types/content";
+import type { SystemModule } from "@/types/content";
 
 export const modules: SystemModule[] = [
   {
@@ -68,12 +68,6 @@ export const modules: SystemModule[] = [
     icon: Mail,
   },
 ];
-
-export function getModule(id: ModuleId): SystemModule {
-  const systemModule = modules.find((item) => item.id === id);
-  if (!systemModule) throw new Error(`Unknown module: ${id}`);
-  return systemModule;
-}
 
 export function isModuleActive(href: string, pathname: string): boolean {
   return href === "/" ? pathname === "/" : pathname.startsWith(href);
