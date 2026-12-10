@@ -50,7 +50,7 @@ export function ProjectUniverse() {
               <span
                 aria-hidden="true"
                 className={cn(
-                  "size-12 rounded-full shadow-[0_0_24px_rgb(124_58_237/0.5)] transition-transform group-hover:scale-110",
+                  "size-12 rounded-full shadow-[0_0_24px_color-mix(in_oklab,var(--color-electric-violet)_50%,transparent)] transition-transform group-hover:scale-110",
                   planetStyles[index % planetStyles.length],
                 )}
               />

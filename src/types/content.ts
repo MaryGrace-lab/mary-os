@@ -7,6 +7,7 @@ export type ModuleId =
   | "skills"
   | "journey"
   | "terminal"
+  | "playground"
   | "resume"
   | "contact";
 
@@ -110,4 +111,12 @@ export type JourneyMilestone = {
   description: string;
   href?: string;
   inProgress?: boolean;
+};
+
+export type Game = {
+  slug: string;
+  name: string;
+  tagline: string;
+  description: string;
+  status: "available" | "in-development";
 };

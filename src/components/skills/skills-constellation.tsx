@@ -98,7 +98,7 @@ export function SkillsConstellation() {
                   className={cn(
                     "rounded-full border px-3 py-1.5 text-xs font-medium whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lilac sm:text-sm",
                     active
-                      ? "border-electric-violet bg-electric-violet text-white"
+                      ? "border-electric-violet bg-electric-violet text-on-accent"
                       : "border-dark-violet bg-deep-space text-lilac hover:border-soft-purple",
                   )}
                 >

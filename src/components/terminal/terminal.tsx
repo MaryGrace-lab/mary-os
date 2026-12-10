@@ -124,7 +124,7 @@ export function Terminal() {
 
   return (
     <div
-      className="flex flex-col overflow-hidden rounded-2xl border border-dark-violet bg-void font-mono text-sm shadow-[0_0_40px_rgb(124_58_237/0.15)]"
+      className="flex flex-col overflow-hidden rounded-2xl border border-dark-violet bg-void font-mono text-sm shadow-[0_0_40px_color-mix(in_oklab,var(--color-electric-violet)_15%,transparent)]"
       onClick={() => {
         if (!window.getSelection()?.toString()) inputRef.current?.focus();
       }}

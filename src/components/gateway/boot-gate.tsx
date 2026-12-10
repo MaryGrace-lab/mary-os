@@ -1,11 +1,11 @@
 "use client";
 
 import { useSyncExternalStore, type ReactNode } from "react";
-import { hasBooted, markBooted, subscribeToBoot } from "@/lib/boot-session";
-import { BootOverlay } from "./boot-overlay";
+import { hasBooted, subscribeToBoot } from "@/lib/boot-session";
+import { ColourGateway } from "./colour-gateway";
 
-// null on the server: the overlay is rendered into the HTML, and the inline
-// boot script hides it with CSS for visitors who have already booted.
+// null on the server: the gateway is rendered into the HTML, and the inline
+// boot script hides it with CSS for returning visitors.
 function getServerBooted() {
   return null;
 }
@@ -15,7 +15,7 @@ export function BootGate({ children }: { children: ReactNode }) {
 
   return (
     <>
-      {booted !== true && <BootOverlay onFinish={markBooted} />}
+      {booted !== true && <ColourGateway />}
       <div inert={booted === false} className="flex flex-1 flex-col">
         {children}
       </div>

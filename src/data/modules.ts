@@ -1,5 +1,6 @@
 import {
   FileText,
+  Gamepad2,
   LayoutDashboard,
   Mail,
   Orbit,
@@ -52,6 +53,13 @@ export const modules: SystemModule[] = [
     href: "/terminal",
     description: "Explore MARY.OS through typed commands.",
     icon: SquareTerminal,
+  },
+  {
+    id: "playground",
+    label: "Playground",
+    href: "/playground",
+    description: "Games and experiments built into MARY.OS.",
+    icon: Gamepad2,
   },
   {
     id: "resume",

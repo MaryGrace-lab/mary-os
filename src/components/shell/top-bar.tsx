@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ThemeSwitcher } from "@/components/colour/theme-switcher";
 import { CurrentModule } from "./current-module";
 import { MobileMenu } from "./mobile-menu";
 import { SystemClock } from "./system-clock";
@@ -17,6 +18,7 @@ export function TopBar() {
       </div>
       <div className="flex items-center gap-3">
         <SystemClock />
+        <ThemeSwitcher />
         <MobileMenu />
       </div>
     </header>
