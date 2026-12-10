@@ -18,7 +18,10 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MARY.OS",
+  title: {
+    default: "MARY.OS",
+    template: "%s | MARY.OS",
+  },
   description: "More than a portfolio. An experience.",
 };
 

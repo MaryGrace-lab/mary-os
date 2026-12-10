@@ -7,6 +7,41 @@
   --color-electric-violet: #7c3aed;
   --color-soft-purple: #a78bfa;
   --color-lilac: #e9d5ff;
+  --color-danger: #f87171;
+
+  --animate-fade-in: fade-in 0.3s ease-out both;
+  --animate-slide-up: slide-up 0.4s ease-out both;
+  --animate-glow: glow 3s ease-in-out infinite;
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slide-up {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes glow {
+    0%,
+    100% {
+      box-shadow: 0 0 0 0 rgb(124 58 237 / 0);
+    }
+    50% {
+      box-shadow: 0 0 24px 2px rgb(124 58 237 / 0.45);
+    }
+  }
 }
 
 @theme inline {
